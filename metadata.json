@@ -1,0 +1,6 @@
+{
+  "name": "ABC Kids Learning",
+  "description": "An interactive Android learning application for toddlers and preschool kids (ages 2-5) to learn the English alphabet, practice letters, take friendly quizzes, and play sounds with Text-to-Speech support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
